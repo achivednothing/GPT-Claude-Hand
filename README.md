@@ -3,7 +3,7 @@
 <p align="center">Windows x64 · Colored ASCII · 40-second silent loop</p>
 
 <p align="center">
-  <a href="https://github.com/achivednothing/GPT-Claude-Hand/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/achivednothing/GPT-Claude-Hand?style=flat-square&color=ffc174&label=download"></a>
+  <a href="https://github.com/achivednothing/GPT-Claude-Hand/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/achivednothing/GPT-Claude-Hand?style=flat-square&color=ff8b57&label=download"></a>
   <a href="https://github.com/achivednothing/GPT-Claude-Hand/actions/workflows/windows.yml"><img alt="Windows build" src="https://github.com/achivednothing/GPT-Claude-Hand/actions/workflows/windows.yml/badge.svg?branch=main"></a>
   <a href="LICENSE"><img alt="Source code: MIT" src="docs/code-mit.svg"></a>
 </p>
