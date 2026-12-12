@@ -1,0 +1,25 @@
+name: Windows build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-2022
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Configure x64
+        run: cmake -S . -B build -A x64 -DBUILD_TESTING=ON
+      - name: Compile the saver
+        run: cmake --build build --config Release
+      - name: Verify the artwork and the embedded release payload
+        run: ctest --test-dir build -C Release --output-on-failure
