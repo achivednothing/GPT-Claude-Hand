@@ -1,10 +1,11 @@
+<p align="center"><img src="docs/icon.png" width="96" height="96" alt="Silver knot and copper starburst, split vertically"></p>
 <h1 align="center">GPT &amp; Claude Hand</h1>
 <p align="center">Windows x64 · Colored ASCII · 40-second silent loop</p>
 
 <p align="center">
   <a href="https://github.com/achivednothing/GPT-Claude-Hand/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/achivednothing/GPT-Claude-Hand?style=flat-square&color=ffc174&label=download"></a>
   <a href="https://github.com/achivednothing/GPT-Claude-Hand/actions/workflows/windows.yml"><img alt="Windows build" src="https://github.com/achivednothing/GPT-Claude-Hand/actions/workflows/windows.yml/badge.svg?branch=main"></a>
-  <a href="LICENSE"><img alt="Source code: MIT" src="https://img.shields.io/badge/code-MIT-a5edfd?style=flat-square"></a>
+  <a href="LICENSE"><img alt="Source code: MIT" src="docs/code-mit.svg"></a>
 </p>
 
 ![A silver GPT knot and a copper-orange Claude starburst take turns between two gold hands. Colored ASCII on black.](docs/preview.gif)
